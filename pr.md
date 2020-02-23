@@ -8,7 +8,7 @@ Learn how to edit videos in Adobe Premiere Pro with these easy-to-follow Premier
 
 通过这些易于遵循的Premiere Pro视频编辑教程，了解如何在Adobe Premiere Pro中编辑视频。
 
-[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582370884/01-languages/01-english/001_cgg3ji.jpg">](https://cutt.ly/Gr0neOA)
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582472396/02-video/pr/001_vezjog.jpg">](https://cutt.ly/Gr0neOA)
 
 <br/><br/>
 
