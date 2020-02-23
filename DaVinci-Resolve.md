@@ -1,5 +1,5 @@
-**Video Editing in DaVinci Resolve 16: Beginner to Advanced**<br/>
-**[Udemy 自学视频] 编辑视频 达芬奇16 – 从小白到高手**
+**[Video Editing in DaVinci Resolve 16: Beginner to Advanced](https://cutt.ly/lr2CoX7)**<br/>
+**[[Udemy 自学视频] 编辑视频 达芬奇16 – 从小白到高手](https://cutt.ly/lr2CoX7)**
 
 
 ***
@@ -8,6 +8,7 @@ Learn Video Editing in DaVinci Resolve 16 with Color Correction & Color Grading 
 
 通过DaVinci Resolve 16中的色彩校正，颜色分级和视觉效果了解DaVinci Resolve 16中的视频编辑
 
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582500719/02-video/video%20edit/003_mtfwoj.jpg">](https://cutt.ly/lr2CoX7)
 
 
 **课程内容**
