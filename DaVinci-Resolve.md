@@ -35,5 +35,7 @@ Learn Video Editing in DaVinci Resolve 16 with Color Correction & Color Grading 
 * 您将使用Motion和ResolveFX完成导入媒体，视频编辑，色彩校正和色彩分级的完整项目。
 
 
-
+***
+更多自修课 <br/>
+https://github.com/sweet-melone/video
 
