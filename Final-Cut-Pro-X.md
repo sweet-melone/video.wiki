@@ -8,6 +8,7 @@ Learning Final Cut Pro X. A detailed course aimed at teaching users how to use F
 	
 学习Final Cut ProX。这是一门详细的课程，教大家如何在Mac 上 使用FCPX。
 
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582472396/02-video/pr/001_vezjog.jpg">](https://cutt.ly/Rr2Iz2W)
 <br/><br/>
 
 
