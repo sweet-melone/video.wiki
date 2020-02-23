@@ -1,5 +1,5 @@
-Adobe Premiere Pro CC: Video Editing in Adobe Premiere Pro <br/>
-[Udemy 自学课]  用Pr 编辑视频
+**[Adobe Premiere Pro CC: Video Editing in Adobe Premiere Pro](https://cutt.ly/rr2IxQI)** <br/>
+**[[Udemy 自学课]  用Pr 编辑视频](https://cutt.ly/rr2IxQI)**
 
 
 ***
@@ -8,7 +8,7 @@ Learn Video Editing in Adobe Premiere Pro with Color Correction & Color Grading 
 
 通过色彩校正和色彩分级以及专业的视频编辑实践，学习Adobe Premiere Pro中的视频编辑
 
-[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582370884/01-languages/01-english/001_cgg3ji.jpg">](https://cutt.ly/Gr0neOA)	
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582475593/02-video/pr/002_x2gbny.jpg">](https://cutt.ly/rr2IxQI)	
 <br/><br/>
 
 **课程内容**
