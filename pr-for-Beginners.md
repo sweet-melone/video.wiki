@@ -42,3 +42,8 @@ Learn how to edit videos in Adobe Premiere Pro with these easy-to-follow Premier
 * 编辑绿屏素材，并添加实际上看起来不错的背景。<br/>
 
 
+***
+更多自修课 <br/>
+https://github.com/sweet-melone/video
+
+
