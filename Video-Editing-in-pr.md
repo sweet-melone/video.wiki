@@ -34,4 +34,7 @@ Learn Video Editing in Adobe Premiere Pro with Color Correction & Color Grading 
 * 还有更多...<br/>
 
 
+***
+更多自修课<br/>
+https://github.com/sweet-melone/video
 
