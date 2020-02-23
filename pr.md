@@ -1,5 +1,5 @@
-**Premiere Pro CC for Beginners: Video Editing in Premiere** <br/>
-**[Udemy 自学课]  零基础学Pr， 努力成为优秀Up 主**
+**[Premiere Pro CC for Beginners: Video Editing in Premiere](https://cutt.ly/Rr2Iz2W)** <br/>
+**[[Udemy 自学课]  零基础学Pr， 努力成为优秀Up 主](https://cutt.ly/Rr2Iz2W)**
 
 
 ***
@@ -8,7 +8,7 @@ Learn how to edit videos in Adobe Premiere Pro with these easy-to-follow Premier
 
 通过这些易于遵循的Premiere Pro视频编辑教程，了解如何在Adobe Premiere Pro中编辑视频。
 
-[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582472396/02-video/pr/001_vezjog.jpg">](https://cutt.ly/Gr0neOA)
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582472396/02-video/pr/001_vezjog.jpg">](https://cutt.ly/Rr2Iz2W)
 
 <br/><br/>
 
