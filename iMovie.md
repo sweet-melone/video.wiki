@@ -1,5 +1,5 @@
-Become an iMovie Master - Create Amazing Movies Today<br/>
-[Udemy 自学视频] 编辑视频 iMovie – 快速上手
+[Become an iMovie Master - Create Amazing Movies Today](https://cutt.ly/Yr2Cf2h)<br/>
+[[Udemy 自学视频] 编辑视频 iMovie – 快速上手](https://cutt.ly/Yr2Cf2h)
 
 
 
@@ -8,6 +8,9 @@ Become an iMovie Master - Create Amazing Movies Today<br/>
 The quickest and easiest way to learn iMovie editing from beginner to advanced. (Practice Media Included)
 
 从入门到高级，学习iMovie编辑的最快，最简单的方法。（包括实践媒体）
+
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582500719/02-video/video%20edit/003_mtfwoj.jpg">](https://cutt.ly/Yr2Cf2h)
+
 <br/><br/>
 
 课程内容
@@ -16,4 +19,7 @@ The quickest and easiest way to learn iMovie editing from beginner to advanced. 
 
 * 学习轻松编辑和制作iMovie项目。我们将从基础知识开始，然后逐步提高基础。在本课程结束时，您将成为iMovie Master！
 
+***
+更多自修课 <br/>
+https://github.com/sweet-melone/video
 
