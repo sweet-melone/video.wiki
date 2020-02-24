@@ -1,5 +1,5 @@
-**After Effects CC 2020: Complete Course from Novice to Expert**<br/>
-**[Udemy 自学视频] 视频编辑小白自学After Effects CC 2020**
+**[After Effects CC 2020: Complete Course from Novice to Expert](https://cutt.ly/mr9ogVs)**<br/>
+**[[Udemy 自学视频] 视频编辑小白自学After Effects CC 2020](https://cutt.ly/mr9ogVs)**
 
 
 ***
@@ -7,6 +7,9 @@ Create stunning Motion Graphics, VFX Visual Effects & VFX Compositing with hands
 
 通过动手教程和50多个实践项目，创建令人惊叹的动态图形，VFX视觉效果和VFX合成。
 
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582547369/02-video/video%20edit/006_jzk2fl.jpg">](https://cutt.ly/mr9ogVs)
+
+<br/><br/>
 
 **课程内容**
 
@@ -37,3 +40,6 @@ Create stunning Motion Graphics, VFX Visual Effects & VFX Compositing with hands
 * 在2D和3D中创建高级字体动画–仅在After Effects中很酷。<br/>
 * 您还可以成为运动图形，视觉效果和合成方面的专家<br/>
 
+***
+更多自修课 <br/>
+https://github.com/sweet-melone/video
