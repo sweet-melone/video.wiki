@@ -1,5 +1,5 @@
 **[Adobe Premiere Pro CC: Video Editing in Adobe Premiere Pro](https://cutt.ly/rr2IxQI)** <br/>
-**[[Udemy 自学视频]  用Pr 编辑视频](https://cutt.ly/rr2IxQI)**
+**[[自学视频编辑Pr] Udemy 自学视频 -- 用Pr 编辑视频](https://cutt.ly/rr2IxQI)**
 
 
 ***
