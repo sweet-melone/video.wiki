@@ -11,7 +11,7 @@ Learn Video Editing in Adobe Premiere Pro with Color Correction & Color Grading 
 [<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582475593/02-video/pr/002_x2gbny.jpg">](https://cutt.ly/rr2IxQI)	
 <br/><br/>
 
-**课程内容**
+**包含内容**
 
 * By the end of the course you'll have created your own Demo-Reel from 1min to 4/5 minutes - depending on your ambitions<br/>
 * The Entire Video Editing Process while you create you Demo Reel with professionally shut footage provided for you.<br/>
