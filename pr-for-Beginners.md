@@ -12,7 +12,7 @@ Learn how to edit videos in Adobe Premiere Pro with these easy-to-follow Premier
 
 <br/><br/>
 
-**课程内容**
+**包含内容**
 
 * Includes CC 2020 Updates!<br/>
 * Edit an entire video from beginning to end, using professional and efficient techniques.<br/>
