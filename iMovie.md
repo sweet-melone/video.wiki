@@ -1,5 +1,5 @@
 **[Become an iMovie Master - Create Amazing Movies Today](https://cutt.ly/Yr2Cf2h)**<br/>
-**[[自学视频编辑Final Cut Pro X] Udemy 自学视频 -- 编辑视频 iMovie – 快速上手](https://cutt.ly/Yr2Cf2h)**
+**[[自学视频编辑iMovie] Udemy 自学视频 -- 编辑视频 iMovie – 快速上手](https://cutt.ly/Yr2Cf2h)**
 
 
 
