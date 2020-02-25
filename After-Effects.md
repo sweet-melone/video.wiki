@@ -1,5 +1,5 @@
 **[After Effects CC 2020: Complete Course from Novice to Expert](https://cutt.ly/mr9ogVs)**<br/>
-**[[Udemy 自学视频] 视频编辑小白自学After Effects CC 2020](https://cutt.ly/mr9ogVs)**
+**[[自学视频编辑After Effects 2020] Udemy 自学视频 -- 视频编辑小白自学After Effects CC ](https://cutt.ly/mr9ogVs)**
 
 
 ***
