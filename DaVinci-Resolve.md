@@ -11,7 +11,7 @@ Learn Video Editing in DaVinci Resolve 16 with Color Correction & Color Grading 
 [<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582500719/02-video/video%20edit/003_mtfwoj.jpg">](https://cutt.ly/lr2CoX7)
 
 
-**课程内容**
+**包含内容**
 
 * How to use DaVinci Resolve for Video Editing from beginner to advanced <br/>
 * Cut Page Quick & Easy Video Editing <br/>
