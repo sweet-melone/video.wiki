@@ -1,5 +1,5 @@
 **[Premiere Pro CC for Beginners: Video Editing in Premiere](https://cutt.ly/Rr2Iz2W)** <br/>
-**[[Udemy 自学视频]  零基础学视频编辑 Pr， 努力成为优秀Up 主](https://cutt.ly/Rr2Iz2W)**
+**[[自学视频编辑Pr]  Udemy 自学视频 -- 零基础学Pr， 努力成为优秀Up 主](https://cutt.ly/Rr2Iz2W)**
 
 
 ***
