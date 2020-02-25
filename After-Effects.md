@@ -11,7 +11,7 @@ Create stunning Motion Graphics, VFX Visual Effects & VFX Compositing with hands
 
 <br/><br/>
 
-**课程内容**
+**包含内容**
 
 
 * How to use all of After Effects CC - in a dynamic, hands on approach.<br/>
