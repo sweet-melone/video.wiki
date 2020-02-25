@@ -1,5 +1,5 @@
 **[Learning Final Cut Pro X - Video Editing Mastery](https://cutt.ly/lr2CsW5)**<br/>
-**[[Udemy 自学视频] 编辑视频 Final Cut Pro X – 如何成为编辑大师](https://cutt.ly/lr2CsW5)**
+**[[自学视频编辑Final Cut Pro X] Udemy 自学视频 -- 编辑视频 Final Cut Pro X – 如何成为编辑大师](https://cutt.ly/lr2CsW5)**
 
 
 ***
