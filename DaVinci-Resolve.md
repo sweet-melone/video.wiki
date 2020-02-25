@@ -1,5 +1,5 @@
 **[Video Editing in DaVinci Resolve 16: Beginner to Advanced](https://cutt.ly/lr2CoX7)**<br/>
-**[[Udemy 自学视频] 编辑视频 达芬奇16 – 从小白到高手](https://cutt.ly/lr2CoX7)**
+**[[自学视频编辑达芬奇16] Udemy 自学视频 -- 编辑视频 达芬奇16 – 从小白到高手](https://cutt.ly/lr2CoX7)**
 
 
 ***
