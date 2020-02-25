@@ -12,7 +12,7 @@ Learning Final Cut Pro X. A detailed course aimed at teaching users how to use F
 <br/><br/>
 
 
-**课程内容**
+**包含内容**
 
 Learn how to become a master with Final Cut Pro X
 
