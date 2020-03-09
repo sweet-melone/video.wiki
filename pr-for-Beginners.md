@@ -4,6 +4,17 @@
 
 ***
 
+这个系列视频介绍的还是非常实用的， 而且比国内的讲解有条理很多。 <br/>
+但是视频比较多， 会陆续上传。
+  
+有条件的同学，可以支持下正版。
+
+需要中文字幕 和 高清的可以email 我
+
+***
+
+
+
 Learn how to edit videos in Adobe Premiere Pro with these easy-to-follow Premiere Pro video editing tutorials.
 
 通过这些易于遵循的Premiere Pro视频编辑教程，了解如何在Adobe Premiere Pro中编辑视频。
