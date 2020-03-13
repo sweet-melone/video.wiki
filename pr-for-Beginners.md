@@ -54,7 +54,7 @@ Learn how to edit videos in Adobe Premiere Pro with these easy-to-follow Premier
 
 
 ***
-更多自修课 <br/>
+更多自修视频 <br/>
 https://github.com/sweet-melone/video <br/>
 E-Mail:<br/>
 wangdudu15@gmail.com
